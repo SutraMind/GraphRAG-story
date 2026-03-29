@@ -1,0 +1,68 @@
+story:
+  title: "Ramayana"
+  author: "Valmiki"
+  source_format: "pdf"
+  source_path: "data/raw/"
+  language: "en"
+
+structure:
+  top_level_unit: "volume"
+  mid_level_unit: "chapter"
+  leaf_level_unit: "paragraph"
+
+entities:
+  character_types:
+    - "protagonist"
+    - "antagonist"
+    - "supporting"
+    - "mythical"
+  location_types:
+    - "city"
+    - "region"
+    - "landmark"
+    - "realm"
+  concept_types:
+    - "theme"
+    - "value"
+    - "ideology"
+
+relationships:
+  custom_types:
+    - "PARENT_OF"
+    - "SIBLING_OF"
+    - "SPOUSE_OF"
+    - "ALLY_OF"
+    - "ENEMY_OF"
+    - "KILLS"
+    - "RULES"
+    - "TRAVELS_TO"
+    - "WIELDS"
+    - "EMBODIES"
+    - "PARTICIPATES_IN"
+
+neo4j:
+  uri: "bolt://localhost:7687"
+  username: "neo4j"
+  password: "graphrag"
+  database: "GraphRAG-story"
+
+vector_store:
+  provider: "chromadb"
+  collection_name: "story_chunks"
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  chunk_size: 2000
+  chunk_overlap: 200
+
+llm:
+  provider: "lmstudio"
+  model_name: "qwen3.5-9b"
+  temperature: 0.3
+  max_tokens: 4096
+  api_key_env: "LMSTUDIO_API_KEY"
+
+retrieval:
+  graph_top_k: 5
+  vector_top_k: 5
+  graph_weight: 0.5
+  vector_weight: 0.5
+  hop_depth: 2

@@ -1,0 +1,54 @@
+# Core dependencies
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# LLM and AI
+openai>=1.0.0
+groq>=0.4.0
+httpx>=0.25.0
+
+# LangChain - Framework for building RAG applications
+langchain>=0.3.26
+langchain-core>=0.3.66,<1.0.0
+langchain-text-splitters>=0.3.8,<1.0.0
+langsmith>=0.1.17
+langchain-openai>=0.3.0
+langchain-community>=0.3.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Text processing
+nltk>=3.8.0
+spacy>=3.6.0
+transformers>=4.33.0
+torch>=2.0.0
+
+# Document parsing
+pypdf>=3.15.0
+python-docx>=0.8.11
+ebooklib>=0.18
+liteparse>=0.1.0
+
+# Sentiment analysis
+vaderSentiment>=3.3.2
+
+# Vector databases and embeddings
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+
+# Graph database
+neo4j>=5.0.0
+
+# API and web
+fastapi>=0.103.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
+
+# Utilities
+click>=8.1.0
+tqdm>=4.66.0
+python-Levenshtein>=0.21.0
